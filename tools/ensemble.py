@@ -2,11 +2,11 @@ from mmcv import load, dump
 from pyskl.smp import *
 import datetime
 
-joint_path = 'work_dirs/ctrgcn/badminton_shuttle_strat/b_100/result.pkl'
-bone_path = 'work_dirs/ctrgcn/badminton_shuttle_strat/bm_100/result.pkl'
+joint_path = 'work_dirs/shgcn/badminton_shuttle_strat/b_100/result.pkl'
+bone_path = 'work_dirs/shgcn/badminton_shuttle_strat/bm_100/result.pkl'
 
-joint_motion_path = 'work_dirs/ctrgcn/badminton_shuttle_strat/j_100/result.pkl'
-bone_motion_path = 'work_dirs/ctrgcn/badminton_shuttle_strat/jm_100/result.pkl'
+joint_motion_path = 'work_dirs/shgcn/badminton_shuttle_strat/j_100/result.pkl'
+bone_motion_path = 'work_dirs/shgcn/badminton_shuttle_strat/jm_100/result.pkl'
 
 joint = load(joint_path)
 bone = load(bone_path)
